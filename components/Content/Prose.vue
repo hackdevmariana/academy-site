@@ -6,7 +6,7 @@
 
 <script setup lang="ts">
 interface Props {
-  data: any
+  data: Record<string, unknown>
 }
 
 defineProps<Props>()

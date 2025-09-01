@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { resolve } from 'path'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
@@ -8,6 +10,10 @@ export default defineNuxtConfig({
     '@nuxt/image',
     '@nuxt/eslint',
     '@nuxt/content',
+    '@nuxt/ui',
+    '@pinia/nuxt',
+    '@vueuse/nuxt',
+    '@vite-pwa/nuxt',
   ],
   auth: {
     baseURL: process.env.AUTH_ORIGIN,
@@ -95,45 +101,13 @@ export default defineNuxtConfig({
       }
     },
     
-    // Configuración de IPX (procesador de imágenes)
-    ipx: {
-      // Configuración de caché
-      cacheDir: '.nuxt/image-cache',
-      
-      // Configuración de dominios permitidos
-      domains: [
-        'images.unsplash.com',
-        'via.placeholder.com',
-        'picsum.photos',
-        'source.unsplash.com'
-      ],
-      
-      // Configuración de formatos de salida
-      output: {
-        format: 'webp'
-      },
-      
-      // Configuración de optimización
-      sharp: {
-        // Configuración de compresión
-        jpeg: {
-          quality: 80,
-          progressive: true
-        },
-        png: {
-          quality: 80,
-          compressionLevel: 9
-        },
-        webp: {
-          quality: 80,
-          effort: 6
-        },
-        avif: {
-          quality: 80,
-          effort: 9
-        }
-      }
-    },
+    // Configuración de dominios permitidos
+    domains: [
+      'images.unsplash.com',
+      'via.placeholder.com',
+      'picsum.photos',
+      'source.unsplash.com'
+    ],
     
     // Configuración de lazy loading
     loading: 'lazy',
@@ -155,5 +129,29 @@ export default defineNuxtConfig({
     
     // Configuración de background
     background: '#f3f4f6'
-  }
+  },
+  
+  // Configuración de PWA
+  pwa: {
+    registerType: 'autoUpdate',
+    workbox: {
+      navigateFallback: '/',
+      globPatterns: ['**/*.{js,css,html,png,svg,ico}']
+    },
+    client: {
+      installPrompt: true
+    },
+    devOptions: {
+      enabled: true,
+      suppressWarnings: process.env.NODE_ENV === 'development'
+    }
+  },
+  
+  // Configuración de UI
+  ui: {
+    global: true,
+    icons: ['heroicons', 'lucide']
+  },
+  
+
 })

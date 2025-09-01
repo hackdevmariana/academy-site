@@ -1,4 +1,4 @@
-export default defineNuxtRouteMiddleware((to, from) => {
+export default defineNuxtRouteMiddleware((_to, _from) => {
   const { status } = useAuth()
   
   // Si el usuario no está autenticado y trata de acceder a una ruta protegida
