@@ -4,7 +4,7 @@ description: "Guía completa para implementar autenticación en aplicaciones Nux
 date: "2024-01-20"
 author: "Academy Team"
 tags: ["nuxt", "auth", "security", "tutorial"]
-image: "/images/nuxt-auth-guide.jpg"
+image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=400&fit=crop&crop=center"
 navTitle: "Autenticación Nuxt"
 ---
 

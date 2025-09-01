@@ -39,10 +39,17 @@
 
         <!-- Imagen destacada -->
         <div v-if="data.image" class="mb-8">
-          <img
+          <OptimizedImage
             :src="data.image"
             :alt="data.title"
-            class="w-full h-64 object-cover rounded-lg"
+            :width="800"
+            :height="400"
+            :loading="'eager'"
+            :placeholder="true"
+            :blur="50"
+            :fit="'cover'"
+            :quality="85"
+            class="w-full h-64 rounded-lg"
           />
         </div>
 

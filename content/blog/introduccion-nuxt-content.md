@@ -4,7 +4,7 @@ description: "Aprende cómo usar Nuxt Content para crear sitios web con contenid
 date: "2024-01-15"
 author: "Academy Team"
 tags: ["nuxt", "content", "tutorial"]
-image: "/images/nuxt-content-intro.jpg"
+image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=400&fit=crop&crop=center"
 navTitle: "Introducción Nuxt Content"
 ---
 

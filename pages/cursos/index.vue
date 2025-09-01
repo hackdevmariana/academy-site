@@ -42,10 +42,17 @@
           class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow"
         >
           <div v-if="curso.image" class="h-48 bg-gray-200">
-            <img
+            <OptimizedImage
               :src="curso.image"
               :alt="curso.title"
-              class="w-full h-full object-cover"
+              :width="400"
+              :height="192"
+              :loading="'lazy'"
+              :placeholder="true"
+              :blur="50"
+              :fit="'cover'"
+              :quality="80"
+              class="w-full h-full"
             />
           </div>
           <div class="p-6">

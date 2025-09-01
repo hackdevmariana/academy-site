@@ -4,7 +4,7 @@ description: "Curso completo para aprender los conceptos básicos de Vue.js"
 date: "2024-01-10"
 author: "Academy Team"
 tags: ["vue", "javascript", "frontend", "curso"]
-image: "/images/vue-fundamentals.jpg"
+image: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=800&h=400&fit=crop&crop=center"
 navTitle: "Fundamentos Vue"
 difficulty: "Principiante"
 duration: "4 semanas"

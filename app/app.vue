@@ -32,6 +32,12 @@
               >
                 Recursos
               </NuxtLink>
+              <NuxtLink
+                to="/demo-imagenes"
+                class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors"
+              >
+                Demo Imágenes
+              </NuxtLink>
             </div>
             
             <!-- Auth Section -->
@@ -78,6 +84,12 @@
                 class="text-gray-700 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium"
               >
                 Recursos
+              </NuxtLink>
+              <NuxtLink
+                to="/demo-imagenes"
+                class="text-gray-700 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium"
+              >
+                Demo Imágenes
               </NuxtLink>
             </div>
           </div>
