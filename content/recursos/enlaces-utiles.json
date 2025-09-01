@@ -1,0 +1,66 @@
+{
+  "title": "Enlaces Útiles",
+  "description": "Recopilación de recursos útiles para desarrollo web",
+  "categories": [
+    {
+      "name": "Documentación",
+      "links": [
+        {
+          "title": "Vue.js",
+          "url": "https://vuejs.org/",
+          "description": "Documentación oficial de Vue.js"
+        },
+        {
+          "title": "Nuxt.js",
+          "url": "https://nuxt.com/",
+          "description": "Framework Vue.js para aplicaciones universales"
+        },
+        {
+          "title": "Tailwind CSS",
+          "url": "https://tailwindcss.com/",
+          "description": "Framework CSS utility-first"
+        }
+      ]
+    },
+    {
+      "name": "Herramientas",
+      "links": [
+        {
+          "title": "VS Code",
+          "url": "https://code.visualstudio.com/",
+          "description": "Editor de código recomendado"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/",
+          "description": "Plataforma de desarrollo colaborativo"
+        },
+        {
+          "title": "Vercel",
+          "url": "https://vercel.com/",
+          "description": "Plataforma de despliegue"
+        }
+      ]
+    },
+    {
+      "name": "Aprendizaje",
+      "links": [
+        {
+          "title": "Vue School",
+          "url": "https://vueschool.io/",
+          "description": "Cursos de Vue.js"
+        },
+        {
+          "title": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/",
+          "description": "Documentación web completa"
+        },
+        {
+          "title": "FreeCodeCamp",
+          "url": "https://www.freecodecamp.org/",
+          "description": "Cursos gratuitos de programación"
+        }
+      ]
+    }
+  ]
+}
