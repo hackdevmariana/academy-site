@@ -9,4 +9,16 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@nuxt/content',
   ],
+  auth: {
+    baseURL: process.env.AUTH_ORIGIN,
+    provider: {
+      type: 'authjs'
+    }
+  },
+  runtimeConfig: {
+    authSecret: process.env.AUTH_SECRET,
+    public: {
+      authOrigin: process.env.AUTH_ORIGIN
+    }
+  }
 })
